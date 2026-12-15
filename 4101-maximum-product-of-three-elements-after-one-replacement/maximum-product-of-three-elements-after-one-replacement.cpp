@@ -22,8 +22,7 @@ public:
 
         }
         ans = largest * seclargest;
-        if(ans<0)
-            return -100000 * ans;
+     
         return 100000 * ans;
     }
 };
